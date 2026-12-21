@@ -1,128 +1,4 @@
 {
-  "15": {
-    "qbasic": {
-      "status": "done",
-      "filename": "0015_multiplication_table.bas"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0015_multiplication_table.py"
-    }
-  },
-  "18": {
-    "qbasic": {
-      "status": "done",
-      "filename": "0018_odd_in_range.bas"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0018_odd_in_range.py"
-    }
-  },
-  "2": {
-    "qbasic": {
-      "status": "done",
-      "filename": "0002_sum_of_three.bas"
-    },
-    "java": {
-      "status": "done",
-      "filename": "0002_sum_of_three.java"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0002_sum_of_three.py"
-    },
-    "c": {
-      "status": "done",
-      "filename": "0002_sum_of_three.c"
-    }
-  },
-  "21": {
-    "qbasic": {
-      "status": "done",
-      "filename": "0021_name_triangle.bas"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0021_name_triangle.py"
-    }
-  },
-  "26": {
-    "qbasic": {
-      "status": "done",
-      "filename": "0026_child_adult.bas"
-    },
-    "java": {
-      "status": "done",
-      "filename": "0026_child_adult.java"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0026_child_or_adult.py"
-    }
-  },
-  "14": {
-    "qbasic": {
-      "status": "done",
-      "filename": "0014_descending_order.bas"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0014_descending_order.py"
-    }
-  },
-  "43": {
-    "qbasic": {
-      "status": "done",
-      "filename": "0043_count_vowels.bas"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0043_count_vowels.py"
-    }
-  },
-  "4": {
-    "qbasic": {
-      "status": "done",
-      "filename": "0004_swap_with_temp.bas"
-    },
-    "java": {
-      "status": "done",
-      "filename": "0004_swap_with_temp.java"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0004_swap_with_temp.py"
-    }
-  },
-  "10": {
-    "qbasic": {
-      "status": "done",
-      "filename": "0010_angle_check.bas"
-    },
-    "java": {
-      "status": "done",
-      "filename": "0010_angle_check.java"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0010_angle_check.py"
-    }
-  },
-  "29": {
-    "qbasic": {
-      "status": "done",
-      "filename": "0029_digit_count_check.bas"
-    },
-    "java": {
-      "status": "done",
-      "filename": "0029_digit_count_check.java"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0029_digit_count_check.py"
-    }
-  },
   "73": {
     "qbasic": {
       "status": "done",
@@ -133,56 +9,80 @@
       "filename": "0073_pattern_sixes.py"
     }
   },
-  "24": {
+  "11": {
     "qbasic": {
       "status": "done",
-      "filename": "0024_perimeter.bas"
+      "filename": "0011_profit_loss.bas"
     },
     "java": {
       "status": "done",
-      "filename": "0024_perimeter.java"
+      "filename": "0011_profit_loss.java"
     },
     "python": {
       "status": "done",
-      "filename": "0024_perimeter.py"
+      "filename": "0011_profit_loss.py"
     }
   },
-  "20": {
+  "9": {
     "qbasic": {
       "status": "done",
-      "filename": "0020_prime_check.bas"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0020_prime_check.py"
-    }
-  },
-  "23": {
-    "qbasic": {
-      "status": "done",
-      "filename": "0023_swap_without_temp.bas"
+      "filename": "0009_sum_or_product.bas"
     },
     "java": {
       "status": "done",
-      "filename": "0023_swap_without_temp.java"
+      "filename": "0009_sum_or_product.java"
     },
     "python": {
       "status": "done",
-      "filename": "0023_swap_without_temp.py"
+      "filename": "0009_sum_or_product.py"
     }
   },
-  "19": {
+  "42": {
     "qbasic": {
       "status": "done",
-      "filename": "0019_even_odd_check.bas"
+      "filename": "0042_palindrome_string.bas"
+    },
+    "python": {
+      "status": "done",
+      "filename": "0042_palindrome_string.py"
+    }
+  },
+  "8": {
+    "qbasic": {
+      "status": "done",
+      "filename": "0008_greater_number.bas"
     },
     "java": {
       "status": "done",
-      "filename": "0019_even_odd_check.java"
+      "filename": "0008_greater_number.java"
     },
     "python": {
       "status": "done",
-      "filename": "0019_even_odd_check.py"
+      "filename": "0008_greater_number.py"
+    }
+  },
+  "16": {
+    "qbasic": {
+      "status": "done",
+      "filename": "0016_digit_operations.bas"
+    },
+    "java": {
+      "status": "done",
+      "filename": "0016_digit_operations.java"
+    },
+    "python": {
+      "status": "done",
+      "filename": "0016_digit_operations.py"
+    }
+  },
+  "15": {
+    "qbasic": {
+      "status": "done",
+      "filename": "0015_multiplication_table.bas"
+    },
+    "python": {
+      "status": "done",
+      "filename": "0015_multiplication_table.py"
     }
   },
   "3": {
@@ -209,28 +109,38 @@
       "filename": "0053_1_to_10.py"
     }
   },
-  "5": {
+  "23": {
     "qbasic": {
       "status": "done",
-      "filename": "0005_area_volume.bas"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0005_area_volume.py"
-    }
-  },
-  "6": {
-    "qbasic": {
-      "status": "done",
-      "filename": "0006_interest_calculator.bas"
+      "filename": "0023_swap_without_temp.bas"
     },
     "java": {
-      "status": "beta",
-      "filename": "0006_interest_calculator_beta.java"
+      "status": "done",
+      "filename": "0023_swap_without_temp.java"
     },
     "python": {
       "status": "done",
-      "filename": "0006_interest_calculator.py"
+      "filename": "0023_swap_without_temp.py"
+    }
+  },
+  "18": {
+    "qbasic": {
+      "status": "done",
+      "filename": "0018_odd_in_range.bas"
+    },
+    "python": {
+      "status": "done",
+      "filename": "0018_odd_in_range.py"
+    }
+  },
+  "12": {
+    "qbasic": {
+      "status": "done",
+      "filename": "0012_natural_numbers.bas"
+    },
+    "python": {
+      "status": "done",
+      "filename": "0012_natural_numbers.py"
     }
   },
   "13": {
@@ -243,42 +153,32 @@
       "filename": "0013_even_numbers.py"
     }
   },
-  "25": {
+  "4": {
     "qbasic": {
       "status": "done",
-      "filename": "0025_voting_eligibility.bas"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0025_factorial_series.py"
-    }
-  },
-  "8": {
-    "qbasic": {
-      "status": "done",
-      "filename": "0008_greater_number.bas"
+      "filename": "0004_swap_with_temp.bas"
     },
     "java": {
       "status": "done",
-      "filename": "0008_greater_number.java"
+      "filename": "0004_swap_with_temp.java"
     },
     "python": {
       "status": "done",
-      "filename": "0008_greater_number.py"
+      "filename": "0004_swap_with_temp.py"
     }
   },
-  "11": {
+  "26": {
     "qbasic": {
       "status": "done",
-      "filename": "0011_profit_loss.bas"
+      "filename": "0026_child_adult.bas"
     },
     "java": {
       "status": "done",
-      "filename": "0011_profit_loss.java"
+      "filename": "0026_child_adult.java"
     },
     "python": {
       "status": "done",
-      "filename": "0011_profit_loss.py"
+      "filename": "0026_child_or_adult.py"
     }
   },
   "22": {
@@ -295,34 +195,28 @@
       "filename": "0022_basic_operations.py"
     }
   },
-  "61": {
+  "10": {
     "qbasic": {
       "status": "done",
-      "filename": "0061_divisible_3_and_7.bas"
+      "filename": "0010_angle_check.bas"
+    },
+    "java": {
+      "status": "done",
+      "filename": "0010_angle_check.java"
     },
     "python": {
       "status": "done",
-      "filename": "0061_divisible_3_and_7.py"
+      "filename": "0010_angle_check.py"
     }
   },
-  "42": {
+  "25": {
     "qbasic": {
       "status": "done",
-      "filename": "0042_palindrome_string.bas"
+      "filename": "0025_voting_eligibility.bas"
     },
     "python": {
       "status": "done",
-      "filename": "0042_palindrome_string.py"
-    }
-  },
-  "51": {
-    "qbasic": {
-      "status": "done",
-      "filename": "0051_circular_swap.bas"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0051_circular_swap.py"
+      "filename": "0025_factorial_series.py"
     }
   },
   "7": {
@@ -337,6 +231,84 @@
     "python": {
       "status": "done",
       "filename": "0007_positive_negative.py"
+    }
+  },
+  "61": {
+    "qbasic": {
+      "status": "done",
+      "filename": "0061_divisible_3_and_7.bas"
+    },
+    "python": {
+      "status": "done",
+      "filename": "0061_divisible_3_and_7.py"
+    }
+  },
+  "29": {
+    "qbasic": {
+      "status": "done",
+      "filename": "0029_digit_count_check.bas"
+    },
+    "java": {
+      "status": "done",
+      "filename": "0029_digit_count_check.java"
+    },
+    "python": {
+      "status": "done",
+      "filename": "0029_digit_count_check.py"
+    }
+  },
+  "21": {
+    "qbasic": {
+      "status": "done",
+      "filename": "0021_name_triangle.bas"
+    },
+    "python": {
+      "status": "done",
+      "filename": "0021_name_triangle.py"
+    }
+  },
+  "17": {
+    "qbasic": {
+      "status": "done",
+      "filename": "0017_reverse_number.bas"
+    },
+    "java": {
+      "status": "done",
+      "filename": "0017_reverse_number.java"
+    },
+    "python": {
+      "status": "done",
+      "filename": "0017_reverse_number.py"
+    }
+  },
+  "20": {
+    "qbasic": {
+      "status": "done",
+      "filename": "0020_prime_check.bas"
+    },
+    "python": {
+      "status": "done",
+      "filename": "0020_prime_check.py"
+    }
+  },
+  "51": {
+    "qbasic": {
+      "status": "done",
+      "filename": "0051_circular_swap.bas"
+    },
+    "python": {
+      "status": "done",
+      "filename": "0051_circular_swap.py"
+    }
+  },
+  "14": {
+    "qbasic": {
+      "status": "done",
+      "filename": "0014_descending_order.bas"
+    },
+    "python": {
+      "status": "done",
+      "filename": "0014_descending_order.py"
     }
   },
   "1": {
@@ -409,136 +381,84 @@
       "filename": "0001_hello_world.bat"
     }
   },
-  "12": {
+  "19": {
     "qbasic": {
       "status": "done",
-      "filename": "0012_natural_numbers.bas"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0012_natural_numbers.py"
-    }
-  },
-  "16": {
-    "qbasic": {
-      "status": "done",
-      "filename": "0016_digit_operations.bas"
+      "filename": "0019_even_odd_check.bas"
     },
     "java": {
       "status": "done",
-      "filename": "0016_digit_operations.java"
+      "filename": "0019_even_odd_check.java"
     },
     "python": {
       "status": "done",
-      "filename": "0016_digit_operations.py"
+      "filename": "0019_even_odd_check.py"
     }
   },
-  "17": {
+  "6": {
     "qbasic": {
       "status": "done",
-      "filename": "0017_reverse_number.bas"
+      "filename": "0006_interest_calculator.bas"
     },
-    "java": {
-      "status": "done",
-      "filename": "0017_reverse_number.java"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0017_reverse_number.py"
-    }
-  },
-  "9": {
-    "qbasic": {
-      "status": "done",
-      "filename": "0009_sum_or_product.bas"
-    },
-    "java": {
-      "status": "done",
-      "filename": "0009_sum_or_product.java"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0009_sum_or_product.py"
-    }
-  },
-  "39": {
-    "java": {
-      "status": "done",
-      "filename": "0039_vowel_consonant.java"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0039_vowel_consonant.py"
-    }
-  },
-  "28": {
     "java": {
       "status": "beta",
-      "filename": "0028_divisibility_check_beta.java"
+      "filename": "0006_interest_calculator_beta.java"
     },
     "python": {
       "status": "done",
-      "filename": "0028_divisibility_check.py"
+      "filename": "0006_interest_calculator.py"
     }
   },
-  "31": {
+  "24": {
+    "qbasic": {
+      "status": "done",
+      "filename": "0024_perimeter.bas"
+    },
     "java": {
-      "status": "beta",
-      "filename": "0031_leap_year_beta.java"
+      "status": "done",
+      "filename": "0024_perimeter.java"
     },
     "python": {
       "status": "done",
-      "filename": "0031_leap_year.py"
+      "filename": "0024_perimeter.py"
     }
   },
-  "32": {
+  "2": {
+    "qbasic": {
+      "status": "done",
+      "filename": "0002_sum_of_three.bas"
+    },
     "java": {
-      "status": "beta",
-      "filename": "0032_neon_number_beta.java"
+      "status": "done",
+      "filename": "0002_sum_of_three.java"
     },
     "python": {
       "status": "done",
-      "filename": "0032_neon_number.py"
+      "filename": "0002_sum_of_three.py"
+    },
+    "c": {
+      "status": "done",
+      "filename": "0002_sum_of_three.c"
     }
   },
-  "37": {
-    "java": {
+  "43": {
+    "qbasic": {
       "status": "done",
-      "filename": "0037_square_cube.java"
+      "filename": "0043_count_vowels.bas"
     },
     "python": {
       "status": "done",
-      "filename": "0037_square_cube.py"
+      "filename": "0043_count_vowels.py"
     }
   },
-  "40": {
-    "java": {
+  "5": {
+    "qbasic": {
       "status": "done",
-      "filename": "0040_boolean_operations.java"
+      "filename": "0005_area_volume.bas"
     },
     "python": {
       "status": "done",
-      "filename": "0040_boolean_operations.py"
-    }
-  },
-  "38": {
-    "java": {
-      "status": "done",
-      "filename": "0038_even_sum_diff.java"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0038_even_sum_diff.py"
-    }
-  },
-  "41": {
-    "java": {
-      "status": "done",
-      "filename": "0041_conditional_operations.java"
-    },
-    "python": {
-      "status": "done",
-      "filename": "0041_conditional_operations.py"
+      "filename": "0005_area_volume.py"
     }
   },
   "35": {
@@ -551,14 +471,74 @@
       "filename": "0035_largest_of_three.py"
     }
   },
-  "34": {
+  "39": {
     "java": {
       "status": "done",
-      "filename": "0034_discount_calculator.java"
+      "filename": "0039_vowel_consonant.java"
     },
     "python": {
       "status": "done",
-      "filename": "0034_discount_calculator.py"
+      "filename": "0039_vowel_consonant.py"
+    }
+  },
+  "37": {
+    "java": {
+      "status": "done",
+      "filename": "0037_square_cube.java"
+    },
+    "python": {
+      "status": "done",
+      "filename": "0037_square_cube.py"
+    }
+  },
+  "31": {
+    "java": {
+      "status": "beta",
+      "filename": "0031_leap_year_beta.java"
+    },
+    "python": {
+      "status": "done",
+      "filename": "0031_leap_year.py"
+    }
+  },
+  "41": {
+    "java": {
+      "status": "done",
+      "filename": "0041_conditional_operations.java"
+    },
+    "python": {
+      "status": "done",
+      "filename": "0041_conditional_operations.py"
+    }
+  },
+  "40": {
+    "java": {
+      "status": "done",
+      "filename": "0040_boolean_operations.java"
+    },
+    "python": {
+      "status": "done",
+      "filename": "0040_boolean_operations.py"
+    }
+  },
+  "28": {
+    "java": {
+      "status": "beta",
+      "filename": "0028_divisibility_check_beta.java"
+    },
+    "python": {
+      "status": "done",
+      "filename": "0028_divisibility_check.py"
+    }
+  },
+  "32": {
+    "java": {
+      "status": "beta",
+      "filename": "0032_neon_number_beta.java"
+    },
+    "python": {
+      "status": "done",
+      "filename": "0032_neon_number.py"
     }
   },
   "36": {
@@ -571,232 +551,24 @@
       "filename": "0036_smaller_of_two.py"
     }
   },
-  "49": {
+  "38": {
+    "java": {
+      "status": "done",
+      "filename": "0038_even_sum_diff.java"
+    },
     "python": {
       "status": "done",
-      "filename": "0049_bmi_calculator.py"
+      "filename": "0038_even_sum_diff.py"
     }
   },
-  "77": {
+  "34": {
+    "java": {
+      "status": "done",
+      "filename": "0034_discount_calculator.java"
+    },
     "python": {
       "status": "done",
-      "filename": "0077_disarium_number.py"
-    }
-  },
-  "63": {
-    "python": {
-      "status": "done",
-      "filename": "0063_odd_numbers.py"
-    }
-  },
-  "50": {
-    "python": {
-      "status": "done",
-      "filename": "0050_km_to_miles.py"
-    }
-  },
-  "44": {
-    "python": {
-      "status": "done",
-      "filename": "0044_word_count.py"
-    }
-  },
-  "79": {
-    "python": {
-      "status": "done",
-      "filename": "0079_ml_metrics.py"
-    }
-  },
-  "68": {
-    "python": {
-      "status": "done",
-      "filename": "0068_pattern_descending.py"
-    }
-  },
-  "66": {
-    "python": {
-      "status": "done",
-      "filename": "0066_countdown.py"
-    }
-  },
-  "89": {
-    "python": {
-      "status": "done",
-      "filename": "0089_first_character_check.py"
-    }
-  },
-  "86": {
-    "python": {
-      "status": "done",
-      "filename": "0086_perfect_number.py"
-    }
-  },
-  "47": {
-    "python": {
-      "status": "done",
-      "filename": "0047_case_check.py"
-    }
-  },
-  "101": {
-    "python": {
-      "status": "done",
-      "filename": "0101_random_even.py"
-    }
-  },
-  "56": {
-    "python": {
-      "status": "done",
-      "filename": "0056_repeat_until_exit.py"
-    }
-  },
-  "72": {
-    "python": {
-      "status": "done",
-      "filename": "0072_armstrong_number.py"
-    }
-  },
-  "30": {
-    "python": {
-      "status": "done",
-      "filename": "0030_palindrome_number.py"
-    }
-  },
-  "52": {
-    "python": {
-      "status": "done",
-      "filename": "0052_de_ratio.py"
-    }
-  },
-  "69": {
-    "python": {
-      "status": "done",
-      "filename": "0069_pattern_ones.py"
-    }
-  },
-  "82": {
-    "python": {
-      "status": "done",
-      "filename": "0082_divisibility.py"
-    }
-  },
-  "70": {
-    "python": {
-      "status": "done",
-      "filename": "0070_spy_number.py"
-    }
-  },
-  "80": {
-    "python": {
-      "status": "done",
-      "filename": "0080_quadratic_roots.py"
-    }
-  },
-  "62": {
-    "python": {
-      "status": "done",
-      "filename": "0062_grade_calculator.py"
-    }
-  },
-  "91": {
-    "python": {
-      "status": "done",
-      "filename": "0091_happy_number.py"
-    }
-  },
-  "85": {
-    "python": {
-      "status": "done",
-      "filename": "0085_arithmetic_series.py"
-    }
-  },
-  "65": {
-    "python": {
-      "status": "done",
-      "filename": "0065_square_cube_menu.py"
-    }
-  },
-  "78": {
-    "python": {
-      "status": "done",
-      "filename": "0078_magic_number.py"
-    }
-  },
-  "75": {
-    "python": {
-      "status": "done",
-      "filename": "0075_sum_odd_even.py"
-    }
-  },
-  "55": {
-    "python": {
-      "status": "done",
-      "filename": "0055_1_to_10_no_5.py"
-    }
-  },
-  "84": {
-    "python": {
-      "status": "done",
-      "filename": "0084_zigzag_pattern.py"
-    }
-  },
-  "33": {
-    "python": {
-      "status": "done",
-      "filename": "0033_guessing_game.py"
-    }
-  },
-  "27": {
-    "python": {
-      "status": "done",
-      "filename": "0027_calculator.py"
-    }
-  },
-  "83": {
-    "python": {
-      "status": "done",
-      "filename": "0083_hcf_lcm.py"
-    }
-  },
-  "76": {
-    "python": {
-      "status": "done",
-      "filename": "0076_char_case.py"
-    }
-  },
-  "92": {
-    "python": {
-      "status": "done",
-      "filename": "0092_roman_to_integer.py"
-    }
-  },
-  "57": {
-    "python": {
-      "status": "done",
-      "filename": "0057_1_to_10_no_7.py"
-    }
-  },
-  "48": {
-    "python": {
-      "status": "done",
-      "filename": "0048_sum_odd_numbers.py"
-    }
-  },
-  "90": {
-    "python": {
-      "status": "done",
-      "filename": "0090_amicable_number.py"
-    }
-  },
-  "81": {
-    "python": {
-      "status": "done",
-      "filename": "0081_triangle_check.py"
-    }
-  },
-  "87": {
-    "python": {
-      "status": "done",
-      "filename": "0087_automorphic_number.py"
+      "filename": "0034_discount_calculator.py"
     }
   },
   "71": {
@@ -805,52 +577,16 @@
       "filename": "0071_pattern_reverse_desc.py"
     }
   },
-  "58": {
+  "56": {
     "python": {
       "status": "done",
-      "filename": "0058_menu_loop.py"
+      "filename": "0056_repeat_until_exit.py"
     }
   },
-  "74": {
+  "49": {
     "python": {
       "status": "done",
-      "filename": "0074_fibonacci.py"
-    }
-  },
-  "59": {
-    "python": {
-      "status": "done",
-      "filename": "0059_count_digits.py"
-    }
-  },
-  "54": {
-    "python": {
-      "status": "done",
-      "filename": "0054_sum_n_natural.py"
-    }
-  },
-  "46": {
-    "python": {
-      "status": "done",
-      "filename": "0046_dollar_rupee.py"
-    }
-  },
-  "88": {
-    "python": {
-      "status": "done",
-      "filename": "0088_toggle_case.py"
-    }
-  },
-  "45": {
-    "python": {
-      "status": "done",
-      "filename": "0045_celsius_fahrenheit.py"
-    }
-  },
-  "64": {
-    "python": {
-      "status": "done",
-      "filename": "0064_factorial.py"
+      "filename": "0049_bmi_calculator.py"
     }
   },
   "67": {
@@ -859,10 +595,274 @@
       "filename": "0067_exponential.py"
     }
   },
+  "50": {
+    "python": {
+      "status": "done",
+      "filename": "0050_km_to_miles.py"
+    }
+  },
+  "55": {
+    "python": {
+      "status": "done",
+      "filename": "0055_1_to_10_no_5.py"
+    }
+  },
+  "58": {
+    "python": {
+      "status": "done",
+      "filename": "0058_menu_loop.py"
+    }
+  },
+  "27": {
+    "python": {
+      "status": "done",
+      "filename": "0027_calculator.py"
+    }
+  },
   "60": {
     "python": {
       "status": "done",
       "filename": "0060_reverse_number.py"
+    }
+  },
+  "30": {
+    "python": {
+      "status": "done",
+      "filename": "0030_palindrome_number.py"
+    }
+  },
+  "74": {
+    "python": {
+      "status": "done",
+      "filename": "0074_fibonacci.py"
+    }
+  },
+  "44": {
+    "python": {
+      "status": "done",
+      "filename": "0044_word_count.py"
+    }
+  },
+  "63": {
+    "python": {
+      "status": "done",
+      "filename": "0063_odd_numbers.py"
+    }
+  },
+  "83": {
+    "python": {
+      "status": "done",
+      "filename": "0083_hcf_lcm.py"
+    }
+  },
+  "84": {
+    "python": {
+      "status": "done",
+      "filename": "0084_zigzag_pattern.py"
+    }
+  },
+  "90": {
+    "python": {
+      "status": "done",
+      "filename": "0090_amicable_number.py"
+    }
+  },
+  "48": {
+    "python": {
+      "status": "done",
+      "filename": "0048_sum_odd_numbers.py"
+    }
+  },
+  "91": {
+    "python": {
+      "status": "done",
+      "filename": "0091_happy_number.py"
+    }
+  },
+  "66": {
+    "python": {
+      "status": "done",
+      "filename": "0066_countdown.py"
+    }
+  },
+  "47": {
+    "python": {
+      "status": "done",
+      "filename": "0047_case_check.py"
+    }
+  },
+  "65": {
+    "python": {
+      "status": "done",
+      "filename": "0065_square_cube_menu.py"
+    }
+  },
+  "57": {
+    "python": {
+      "status": "done",
+      "filename": "0057_1_to_10_no_7.py"
+    }
+  },
+  "70": {
+    "python": {
+      "status": "done",
+      "filename": "0070_spy_number.py"
+    }
+  },
+  "52": {
+    "python": {
+      "status": "done",
+      "filename": "0052_de_ratio.py"
+    }
+  },
+  "46": {
+    "python": {
+      "status": "done",
+      "filename": "0046_dollar_rupee.py"
+    }
+  },
+  "33": {
+    "python": {
+      "status": "done",
+      "filename": "0033_guessing_game.py"
+    }
+  },
+  "75": {
+    "python": {
+      "status": "done",
+      "filename": "0075_sum_odd_even.py"
+    }
+  },
+  "89": {
+    "python": {
+      "status": "done",
+      "filename": "0089_first_character_check.py"
+    }
+  },
+  "81": {
+    "python": {
+      "status": "done",
+      "filename": "0081_triangle_check.py"
+    }
+  },
+  "88": {
+    "python": {
+      "status": "done",
+      "filename": "0088_toggle_case.py"
+    }
+  },
+  "87": {
+    "python": {
+      "status": "done",
+      "filename": "0087_automorphic_number.py"
+    }
+  },
+  "64": {
+    "python": {
+      "status": "done",
+      "filename": "0064_factorial.py"
+    }
+  },
+  "86": {
+    "python": {
+      "status": "done",
+      "filename": "0086_perfect_number.py"
+    }
+  },
+  "92": {
+    "python": {
+      "status": "done",
+      "filename": "0092_roman_to_integer.py"
+    }
+  },
+  "45": {
+    "python": {
+      "status": "done",
+      "filename": "0045_celsius_fahrenheit.py"
+    }
+  },
+  "85": {
+    "python": {
+      "status": "done",
+      "filename": "0085_arithmetic_series.py"
+    }
+  },
+  "68": {
+    "python": {
+      "status": "done",
+      "filename": "0068_pattern_descending.py"
+    }
+  },
+  "79": {
+    "python": {
+      "status": "done",
+      "filename": "0079_ml_metrics.py"
+    }
+  },
+  "78": {
+    "python": {
+      "status": "done",
+      "filename": "0078_magic_number.py"
+    }
+  },
+  "59": {
+    "python": {
+      "status": "done",
+      "filename": "0059_count_digits.py"
+    }
+  },
+  "80": {
+    "python": {
+      "status": "done",
+      "filename": "0080_quadratic_roots.py"
+    }
+  },
+  "72": {
+    "python": {
+      "status": "done",
+      "filename": "0072_armstrong_number.py"
+    }
+  },
+  "77": {
+    "python": {
+      "status": "done",
+      "filename": "0077_disarium_number.py"
+    }
+  },
+  "101": {
+    "python": {
+      "status": "done",
+      "filename": "0101_random_even.py"
+    }
+  },
+  "82": {
+    "python": {
+      "status": "done",
+      "filename": "0082_divisibility.py"
+    }
+  },
+  "76": {
+    "python": {
+      "status": "done",
+      "filename": "0076_char_case.py"
+    }
+  },
+  "69": {
+    "python": {
+      "status": "done",
+      "filename": "0069_pattern_ones.py"
+    }
+  },
+  "54": {
+    "python": {
+      "status": "done",
+      "filename": "0054_sum_n_natural.py"
+    }
+  },
+  "62": {
+    "python": {
+      "status": "done",
+      "filename": "0062_grade_calculator.py"
     }
   }
 }
